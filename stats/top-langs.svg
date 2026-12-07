@@ -10,19 +10,19 @@
   <rect x="0.5" y="0.5" rx="4.5" width="399" height="199" fill="#151515" stroke="#e4e2e2"/>
   <g class="l" style="animation-delay:0.70s"><text x="25" y="35" class="title">Most Used Languages</text></g>
   <clipPath id="round"><rect x="0" y="0" width="350" height="8" rx="5"/></clipPath>
-  <g transform="translate(25, 55)" clip-path="url(#round)"><g class="grow" style="animation-delay:0.85s"><rect x="0" y="0" width="128.1542005993448" height="8" fill="#3178c6"/><rect x="128.1542005993448" y="0" width="56.83362304891423" height="8" fill="#e34c26"/><rect x="184.98782364825902" y="0" width="53.22628377191709" height="8" fill="#663399"/><rect x="238.2141074201761" y="0" width="49.01150979847135" height="8" fill="#3572A5"/><rect x="287.22561721864747" y="0" width="34.349343057820036" height="8" fill="#f1e05a"/><rect x="321.5749602764675" y="0" width="28.425039723532514" height="8" fill="#00ADD8"/></g></g>
+  <g transform="translate(25, 55)" clip-path="url(#round)"><g class="grow" style="animation-delay:0.85s"><rect x="0" y="0" width="128.0983995864193" height="8" fill="#3178c6"/><rect x="128.0983995864193" y="0" width="56.96127380646303" height="8" fill="#e34c26"/><rect x="185.05967339288233" y="0" width="53.20310793737681" height="8" fill="#663399"/><rect x="238.26278133025914" y="0" width="48.99016916446192" height="8" fill="#3572A5"/><rect x="287.25295049472106" y="0" width="34.33438663714099" height="8" fill="#f1e05a"/><rect x="321.58733713186206" y="0" width="28.41266286813797" height="8" fill="#00ADD8"/></g></g>
   <g transform="translate(25, 80)">
     <g class="l" style="animation-delay:1.10s"><g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-      <text x="15" y="10" class="lang">TypeScript 36.62%</text>
+      <text x="15" y="10" class="lang">TypeScript 36.60%</text>
     </g></g>
     <g class="l" style="animation-delay:1.20s"><g transform="translate(175, 0)">
       <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-      <text x="15" y="10" class="lang">HTML 16.24%</text>
+      <text x="15" y="10" class="lang">HTML 16.27%</text>
     </g></g>
     <g class="l" style="animation-delay:1.30s"><g transform="translate(0, 25)">
       <circle cx="5" cy="6" r="5" fill="#663399"/>
-      <text x="15" y="10" class="lang">CSS 15.21%</text>
+      <text x="15" y="10" class="lang">CSS 15.20%</text>
     </g></g>
     <g class="l" style="animation-delay:1.40s"><g transform="translate(175, 25)">
       <circle cx="5" cy="6" r="5" fill="#3572A5"/>
