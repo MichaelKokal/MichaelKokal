@@ -10,31 +10,31 @@
   <rect x="0.5" y="0.5" rx="4.5" width="399" height="199" fill="#151515" stroke="#e4e2e2"/>
   <g class="l" style="animation-delay:0.70s"><text x="25" y="35" class="title">Most Used Languages</text></g>
   <clipPath id="round"><rect x="0" y="0" width="350" height="8" rx="5"/></clipPath>
-  <g transform="translate(25, 55)" clip-path="url(#round)"><g class="grow" style="animation-delay:0.85s"><rect x="0" y="0" width="128.0983995864193" height="8" fill="#3178c6"/><rect x="128.0983995864193" y="0" width="56.96127380646303" height="8" fill="#e34c26"/><rect x="185.05967339288233" y="0" width="53.20310793737681" height="8" fill="#663399"/><rect x="238.26278133025914" y="0" width="48.99016916446192" height="8" fill="#3572A5"/><rect x="287.25295049472106" y="0" width="34.33438663714099" height="8" fill="#f1e05a"/><rect x="321.58733713186206" y="0" width="28.41266286813797" height="8" fill="#00ADD8"/></g></g>
+  <g transform="translate(25, 55)" clip-path="url(#round)"><g class="grow" style="animation-delay:0.85s"><rect x="0" y="0" width="124.79245303345124" height="8" fill="#3178c6"/><rect x="124.79245303345124" y="0" width="63.73782492125672" height="8" fill="#e34c26"/><rect x="188.53027795470797" y="0" width="51.83004916489699" height="8" fill="#663399"/><rect x="240.36032711960496" y="0" width="47.72583735858864" height="8" fill="#3572A5"/><rect x="288.0861644781936" y="0" width="34.234442898830196" height="8" fill="#f1e05a"/><rect x="322.3206073770238" y="0" width="27.679392622976206" height="8" fill="#00ADD8"/></g></g>
   <g transform="translate(25, 80)">
     <g class="l" style="animation-delay:1.10s"><g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-      <text x="15" y="10" class="lang">TypeScript 36.60%</text>
+      <text x="15" y="10" class="lang">TypeScript 35.65%</text>
     </g></g>
     <g class="l" style="animation-delay:1.20s"><g transform="translate(175, 0)">
       <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-      <text x="15" y="10" class="lang">HTML 16.27%</text>
+      <text x="15" y="10" class="lang">HTML 18.21%</text>
     </g></g>
     <g class="l" style="animation-delay:1.30s"><g transform="translate(0, 25)">
       <circle cx="5" cy="6" r="5" fill="#663399"/>
-      <text x="15" y="10" class="lang">CSS 15.20%</text>
+      <text x="15" y="10" class="lang">CSS 14.81%</text>
     </g></g>
     <g class="l" style="animation-delay:1.40s"><g transform="translate(175, 25)">
       <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-      <text x="15" y="10" class="lang">Python 14.00%</text>
+      <text x="15" y="10" class="lang">Python 13.64%</text>
     </g></g>
     <g class="l" style="animation-delay:1.50s"><g transform="translate(0, 50)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
-      <text x="15" y="10" class="lang">JavaScript 9.81%</text>
+      <text x="15" y="10" class="lang">JavaScript 9.78%</text>
     </g></g>
     <g class="l" style="animation-delay:1.60s"><g transform="translate(175, 50)">
       <circle cx="5" cy="6" r="5" fill="#00ADD8"/>
-      <text x="15" y="10" class="lang">Go 8.12%</text>
+      <text x="15" y="10" class="lang">Go 7.91%</text>
     </g></g>
   </g>
 </svg>
